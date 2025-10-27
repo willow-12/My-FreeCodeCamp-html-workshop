@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <title>Video Compilation Page</title>
+</head>
+
+<body>
+    <main>
+        <h1>Breast Cancer</h1>
+        <p>Breast cancer is a disease in which cells in the breast grow uncontrollably. These cells can form a tumor, invade nearby tissues, or spread (metastasize) to other parts of the body.</p>
+        <section>
+            <h2>Risk factors</h2>
+            <p>Some factors increase the likelihood of developing breast cancer:
+
+
+Age & Gender: Most common in women over 40. Rare in men but possible.
+
+Family history & genetics: BRCA1/BRCA2 mutations or close relatives with breast/ovarian cancer.
+
+Hormones: Early menstruation, late menopause, or long-term hormone therapy.
+
+Lifestyle: Obesity, alcohol, smoking, lack of physical activity.
+
+Radiation exposure: Especially to the chest area.
+
+Reproductive history: Never having children or having children late in life.</p>
+
+
+
+<iframe
+title="Risk factors"
+width="560"
+height="240"
+src="https://youtu.be/KCEWNd1S6ak?si=aIZO4EuyUezAElnK">
+</iframe>
+</section>
+
+<section>
+    <h2>Common Signs & Symptoms</h2>
+    <p>These are the common signs of Breast Cancer
+    
+        A new lump in the breast or underarm (most common).
+
+Change in breast size or shape.
+
+Skin changes – dimpling, redness, thickening, or orange-peel texture.
+
+Nipple changes – inversion, discharge (especially bloody), or scaling.
+
+Persistent pain in the breast or armpit.
+
+Swelling in the armpit or collarbone area (lymph node involvement).</p>
+    
+    <iframe
+    title="signs"
+    width="560"
+    height="240"
+    src="https://www.youtube.com/watch?v=Q54HZ6GcjVg"></iframe>
+    </section>
+    <section>
+        <h2>Diagnosis</h2>
+        <p>Doctors may use:
+
+    
+Clinical breast exam: Physical check for lumps or changes.
+
+Imaging
+
+Mammogram – X-ray of the breast.
+
+Ultrasound – especially for dense breasts or cysts.
+
+MRI – in high-risk cases.
+
+Biopsy: Taking tissue to check for cancer cells.
+
+Genetic testing: If there’s a strong family history.</p>
+
+<iframe
+width="560"
+height="240"
+title="Diagnosis"
+src="https://www.youtube.com/watch?v=cwDITwyuuYk"></iframe>
+</section>
+
+
+
+
+</body>
+</main>
+
+</html>
